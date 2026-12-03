@@ -98,3 +98,11 @@ This project was developed by students at the [University of Victoria](https://w
 [website-prod-shield]: https://img.shields.io/website?down_message=prod%20offline&up_message=prod&url=https%3A%2F%2Fcourseup.vikelabs.ca
 [website-staging-link]: https://courseup.vikelabs.dev/
 [website-prod-link]: https://courseup.vikelabs.ca/
+
+---
+
+## Maintainer
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
